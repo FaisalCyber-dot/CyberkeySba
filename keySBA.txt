@@ -1,6 +1,6 @@
 {
-  "key": "vfhzggsbbzb",
-  "KeySystemSite": "https://loot-link.com/s?MBdRfBf1",
+  "key": "nbxgsghsg",
+  "KeySystemSite": "https://lootdest.org/s?7jbBNTYw",
   "TutorialUrl": "https://youtu.be/jcz3Q6ZHddE?si=EInejV9b5VCahzp0",
   "status": "active",
   "version": "1.0"
